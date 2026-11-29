@@ -14,6 +14,8 @@ and Analysis of Shapes: lecture 7](http://www.enseignement.polytechnique.fr/info
 
 [3D Deep Learning on Point Cloud Data](http://graphics.stanford.edu/courses/cs468-17-spring/LectureSlides/L16%20-%203d%20deep%20learning%20on%20point%20cloud%20(analysis)%20and%20joint%20embedding.pdf)
 
+[3D Point Cloud Annotation Tools Compared](https://dataannotationtools.com/3d-point-cloud-annotation-tools). Comparison of 10 LiDAR labeling tools on cuboids, segmentation, sequences, file formats and price, with sources.
+
 ## Libraries
 
 - [**PCL - Point Cloud Library**](http://pointclouds.org/) is a standalone, large scale, open project for 2D/3D image and point cloud processing.
