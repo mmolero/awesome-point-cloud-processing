@@ -40,6 +40,7 @@ Open Source Project
 - [**OpenFlipper**](http://www.openflipper.org/). An Open Source Geometry Processing and Rendering Framework
 - [**PotreeDesktop**](https://github.com/potree/PotreeDesktop). A desktop/portable version of the web-based point cloud viewer [**Potree**](https://github.com/potree/potree)
 - [**3d-annotation-tool**](https://github.com/StrayRobots/3d-annotation-tool). A lightweight desktop application to annotate pointclouds for machine learning.
+- [**CADground**](https://github.com/flatlogic/cadground). Open-source 3D workspace and agent harness for inspecting E57, PLY and PCD point clouds, taking measurements, and reconstructing editable CAD geometry.
 
 ## Servers
 
