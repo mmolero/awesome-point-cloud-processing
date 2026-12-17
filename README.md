@@ -31,6 +31,7 @@ and Analysis of Shapes: lecture 7](http://www.enseignement.polytechnique.fr/info
 - [**PyVista**](https://github.com/pyvista/pyvista/) 3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit(VTK).
 - [**pyntcloud**](https://github.com/daavoo/pyntcloud) is a Python library for working with 3D point clouds.
 - [**pylas**](https://github.com/tmontaigu/pylas) Reading Las (lidar) in Python.
+- [**lasrs-cpp**](https://github.com/bloom256/lasrs-cpp) C++20 and C library for reading and writing LAS, LAZ and COPC with parallel LAZ decoding, built on the Rust crates las-rs and laz-rs.
 - [**PyTorch**](https://github.com/rusty1s/pytorch_geometric) PyTorch Geometric (PyG) is a geometric deep learning extension library for PyTorch.
 - [**CloudComPy**](https://github.com/CloudCompare/CloudComPy). Python wrapper for CloudCompare.
 - [**PyMeshLab**](https://pymeshlab.readthedocs.io/en/latest/). Python library that interfaces to MeshLab.
