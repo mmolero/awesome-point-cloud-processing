@@ -16,6 +16,8 @@ and Analysis of Shapes: lecture 7](http://www.enseignement.polytechnique.fr/info
 
 [3D Point Cloud Annotation Tools Compared](https://dataannotationtools.com/3d-point-cloud-annotation-tools). Comparison of 10 LiDAR labeling tools on cuboids, segmentation, sequences, file formats and price, with sources.
 
+[PLY and 3D File Formats Guide with Local Header Inspector](https://blenderapi.com/render-glossary/geometry/3d-file-formats). How PLY stores point clouds (ASCII or binary, point-only files, per-vertex properties) compared with OBJ, glTF and USD, plus a browser tool that reads PLY, OBJ, STL and glTF headers locally without uploading the file.
+
 ## Libraries
 
 - [**PCL - Point Cloud Library**](http://pointclouds.org/) is a standalone, large scale, open project for 2D/3D image and point cloud processing.
