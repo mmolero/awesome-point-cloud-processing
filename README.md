@@ -59,6 +59,7 @@ Open Source Project
 
 - [**LidarKit**](https://lidar-kit.com/) is a browser-based LAS, LAZ, COPC and E57 viewer and converter that decodes files locally with WebAssembly.
 - [**Potree**](https://github.com/potree/potree) is a web-based octree viewer written in Javascript.
+- [**copc-tileset-provider**](https://github.com/kunyoungparkk/COPCTilesetProvider) is a TypeScript library that streams COPC files into CesiumJS over HTTP Range requests, without converting them to 3D Tiles first.
 
 ## Conferences
 
