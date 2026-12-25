@@ -52,6 +52,7 @@ Open Source Project
 - [**3d-annotation-tool**](https://github.com/StrayRobots/3d-annotation-tool). A lightweight desktop application to annotate pointclouds for machine learning.
 - [**CADground**](https://github.com/flatlogic/cadground). Open-source 3D workspace and agent harness for inspecting E57, PLY and PCD point clouds, taking measurements, and reconstructing editable CAD geometry.
 - [**argus-survey**](https://github.com/smk762/argus-survey). Open-source Python point-cloud deliverables for land surveyors (QA, ground classification, DTM/DSM/CHM, contours, stockpile volumes, cut/fill, epoch change, ASPRS Edition 2 vertical accuracy) over LAS/LAZ/COPC/E57 with full PDAL/GDAL provenance.
+- [**ObjectDNA**](https://github.com/nazeeh111/ObjectDNA). Local 3D workbench that fits editable CAD geometry (brackets, open enclosures, and drilled blocks) from point clouds or scanned meshes with analytic STEP, STL, and CadQuery export.
 
 ## Servers
 
